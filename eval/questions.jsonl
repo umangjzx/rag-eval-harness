@@ -1,0 +1,70 @@
+{"id": "a00", "question": "Does Sentinel need an API key to run end to end?", "answerable": true, "gold_doc": "sentinel-soc.md", "gold": ["no API key"], "split": "dev"}
+{"id": "a01", "question": "What kind of SQL does Sentinel allow?", "answerable": true, "gold_doc": "sentinel-soc.md", "gold": ["Single read-only"], "split": "test"}
+{"id": "a02", "question": "Which LLM does the supply chain copilot demo use on Databricks?", "answerable": true, "gold_doc": "supply-chain-copilot.md", "gold": ["Llama 3.3 70B"], "split": "dev"}
+{"id": "a03", "question": "How many tests run in CI for the supply chain copilot?", "answerable": true, "gold_doc": "supply-chain-copilot.md", "gold": ["39 tests"], "split": "test"}
+{"id": "a04", "question": "Which Node version do CI and the Docker image use for the copilot?", "answerable": true, "gold_doc": "supply-chain-copilot.md", "gold": ["Node 22"], "split": "dev"}
+{"id": "a05", "question": "What engine runs the text-to-SQL locally?", "answerable": true, "gold_doc": "supply-chain-copilot.md", "gold": ["DuckDB"], "split": "test"}
+{"id": "a06", "question": "What mean absolute error did VayuCast achieve in the backtest?", "answerable": true, "gold_doc": "vayucast.md", "gold": ["37.2"], "split": "dev"}
+{"id": "a07", "question": "How many stations are in the NCR station registry?", "answerable": true, "gold_doc": "vayucast.md", "gold": ["65-station"], "split": "test"}
+{"id": "a08", "question": "Which gradient boosting library powers the VayuCast emulator?", "answerable": true, "gold_doc": "vayucast.md", "gold": ["LightGBM"], "split": "dev"}
+{"id": "a09", "question": "Which Smart India Hackathon problem statement is VayuCast for?", "answerable": true, "gold_doc": "vayucast.md", "gold": ["26082"], "split": "test"}
+{"id": "a10", "question": "Which library finds the hand landmarks in the sign language translator?", "answerable": true, "gold_doc": "real-time-sign-language-translator.md", "gold": ["MediaPipe"], "split": "dev"}
+{"id": "a11", "question": "What local address does the sign language app run on?", "answerable": true, "gold_doc": "real-time-sign-language-translator.md", "gold": ["127.0.0.1:5000"], "split": "test"}
+{"id": "a12", "question": "Which port does the PEWS backend listen on?", "answerable": true, "gold_doc": "Procrastination-Early-Warning-System-PEWS-.md", "gold": ["--port 8000"], "split": "dev"}
+{"id": "a13", "question": "What did the original PEWS model always predict?", "answerable": true, "gold_doc": "Procrastination-Early-Warning-System-PEWS-.md", "gold": ["always focused"], "split": "test"}
+{"id": "a14", "question": "Which database stores behavioural data in PEWS?", "answerable": true, "gold_doc": "Procrastination-Early-Warning-System-PEWS-.md", "gold": ["SQLite"], "split": "dev"}
+{"id": "a15", "question": "How many tests does PhishGuard have?", "answerable": true, "gold_doc": "PhishGuardAI-Link-Analyzer.md", "gold": ["23 tests"], "split": "test"}
+{"id": "a16", "question": "Which free feed does PhishGuard use for reputation without a key?", "answerable": true, "gold_doc": "PhishGuardAI-Link-Analyzer.md", "gold": ["OpenPhish"], "split": "dev"}
+{"id": "a17", "question": "Which port does the YouTube MCP server use on my computer?", "answerable": true, "gold_doc": "Video-Summarizer-Youtube.md", "gold": ["port 8080"], "split": "test"}
+{"id": "a18", "question": "What tunnel tool exposes the YouTube MCP server?", "answerable": true, "gold_doc": "Video-Summarizer-Youtube.md", "gold": ["ngrok"], "split": "dev"}
+{"id": "a19", "question": "What accuracy did the v1 model get on the shifted traffic?", "answerable": true, "gold_doc": "mlops-model-lifecycle.md", "gold": ["0.579"], "split": "test"}
+{"id": "a20", "question": "How many tests does the model lifecycle project have?", "answerable": true, "gold_doc": "mlops-model-lifecycle.md", "gold": ["19 tests"], "split": "dev"}
+{"id": "a21", "question": "Which algorithm became version 2 after the retrain?", "answerable": true, "gold_doc": "mlops-model-lifecycle.md", "gold": ["gradient boosting"], "split": "test"}
+{"id": "a22", "question": "How many tests does the DSA visualizer run?", "answerable": true, "gold_doc": "Dsa_Visualizer.md", "gold": ["430"], "split": "dev"}
+{"id": "a23", "question": "Which database does CivicPulse use?", "answerable": true, "gold_doc": "civicpulse.md", "gold": ["SQLite"], "split": "test"}
+{"id": "a24", "question": "Which licence is CivicPulse released under?", "answerable": true, "gold_doc": "civicpulse.md", "gold": ["MIT License"], "split": "dev"}
+{"id": "a25", "question": "How many server tests does AgriLens have?", "answerable": true, "gold_doc": "Agrilens.md", "gold": ["18 tests"], "split": "test"}
+{"id": "a26", "question": "Which runtime executes the plant disease CNN in AgriLens?", "answerable": true, "gold_doc": "Agrilens.md", "gold": ["ONNX Runtime"], "split": "dev"}
+{"id": "a27", "question": "Which database does the AgriLens server connect to?", "answerable": true, "gold_doc": "Agrilens.md", "gold": ["mongodb"], "split": "test"}
+{"id": "a28", "question": "Which local server powers the Describe your situation helper in GoalWise?", "answerable": true, "gold_doc": "GoalWise.md", "gold": ["Ollama"], "split": "dev"}
+{"id": "a29", "question": "How large is the GoalWise API Docker image?", "answerable": true, "gold_doc": "GoalWise.md", "gold": ["974 MB"], "split": "test"}
+{"id": "a30", "question": "How many tests are in the Amazon Ads analytics project?", "answerable": true, "gold_doc": "amazon-ads-search-term-analytics.md", "gold": ["15 tests"], "split": "dev"}
+{"id": "a31", "question": "Which command line flag sets the target ACOS?", "answerable": true, "gold_doc": "amazon-ads-search-term-analytics.md", "gold": ["--target-acos"], "split": "test"}
+{"id": "a32", "question": "How many labelled images does the drowsiness dataset have?", "answerable": true, "gold_doc": "Driver_drowsiness_prediction.md", "gold": ["66,521"], "split": "dev"}
+{"id": "a33", "question": "Which architecture combines MobileNetV3 with temporal modelling?", "answerable": true, "gold_doc": "Driver_drowsiness_prediction.md", "gold": ["BiLSTM"], "split": "test"}
+{"id": "a34", "question": "What is the fallback chain for face detection in the drowsiness system?", "answerable": true, "gold_doc": "Driver_drowsiness_prediction.md", "gold": ["Haar Cascades"], "split": "dev"}
+{"id": "a35", "question": "Which UI framework does the solar irradiance app use?", "answerable": true, "gold_doc": "Hybrid-ML-Pipeline-for-Solar-Irradiance-Prediction.md", "gold": ["Streamlit"], "split": "test"}
+{"id": "a36", "question": "Which technique handles class imbalance in the loan prediction project?", "answerable": true, "gold_doc": "Lending-Club-Loan-Prediction.md", "gold": ["SMOTE"], "split": "dev"}
+{"id": "a37", "question": "Which browser API does Cognisync rely on for audio?", "answerable": true, "gold_doc": "Cognisync-Neurorehabilitation.md", "gold": ["Web Audio API"], "split": "test"}
+{"id": "a38", "question": "Which test method evaluates the stock models?", "answerable": true, "gold_doc": "Stock-Prediction-Dashboard-AI.md", "gold": ["walk-forward"], "split": "dev"}
+{"id": "a39", "question": "How many tests does the Indian crime analytics project have?", "answerable": true, "gold_doc": "Indian-Crime-Data-Analytics-ML-Platform.md", "gold": ["11 tests"], "split": "test"}
+{"id": "a40", "question": "Which framework replaced Flask in the disease prediction API?", "answerable": true, "gold_doc": "Disease-Prediction-and-Recommendation-System.md", "gold": ["FastAPI"], "split": "dev"}
+{"id": "a41", "question": "Which transformer model does the threat intelligence project use for entity extraction?", "answerable": true, "gold_doc": "Cyber-Threat-Intelligence-using-NLP.md", "gold": ["bert-large-cased-finetuned-conll03"], "split": "test"}
+{"id": "a42", "question": "How many tests does the cyber threat intelligence project have?", "answerable": true, "gold_doc": "Cyber-Threat-Intelligence-using-NLP.md", "gold": ["13 tests"], "split": "dev"}
+{"id": "a43", "question": "How many rows does bias_dataset.csv really contain?", "answerable": true, "gold_doc": "Bias-detection-in-text-Using-NLP.md", "gold": ["116"], "split": "test"}
+{"id": "a44", "question": "What accuracy does always predicting Slight give on the traffic data?", "answerable": true, "gold_doc": "india-traffic-accident-analytics.md", "gold": ["84.6%"], "split": "dev"}
+{"id": "a45", "question": "How many rows does the traffic accident dataset have?", "answerable": true, "gold_doc": "india-traffic-accident-analytics.md", "gold": ["12,316"], "split": "test"}
+{"id": "a46", "question": "Which framework is the stock market intelligence frontend built with?", "answerable": true, "gold_doc": "stockmarket-intelligence.md", "gold": ["Next.js 16"], "split": "dev"}
+{"id": "a47", "question": "Which port does the stock market intelligence API container use?", "answerable": true, "gold_doc": "stockmarket-intelligence.md", "gold": ["8000"], "split": "test"}
+{"id": "a48", "question": "What does Sentinel run when no LLM key is set?", "answerable": true, "gold_doc": "sentinel-soc.md", "gold": ["deterministic offline analyst"], "split": "dev"}
+{"id": "a49", "question": "Is the supply chain copilot demo public and rate limited?", "answerable": true, "gold_doc": "supply-chain-copilot.md", "gold": ["rate-limited"], "split": "test"}
+{"id": "u00", "question": "What is the monthly salary of the author?", "answerable": false, "gold_doc": null, "gold": [], "split": "dev"}
+{"id": "u01", "question": "How many GitHub stars does Sentinel have?", "answerable": false, "gold_doc": null, "gold": [], "split": "test"}
+{"id": "u02", "question": "Which projects use the Rust programming language?", "answerable": false, "gold_doc": null, "gold": [], "split": "dev"}
+{"id": "u03", "question": "What GPU was used to train the PEWS LSTM?", "answerable": false, "gold_doc": null, "gold": [], "split": "test"}
+{"id": "u04", "question": "What are the support helpdesk opening hours?", "answerable": false, "gold_doc": null, "gold": [], "split": "dev"}
+{"id": "u05", "question": "Which projects were deployed on Kubernetes?", "answerable": false, "gold_doc": null, "gold": [], "split": "test"}
+{"id": "u06", "question": "How much venture capital did Sentinel raise?", "answerable": false, "gold_doc": null, "gold": [], "split": "dev"}
+{"id": "u07", "question": "Which project uses the Mistral Large model?", "answerable": false, "gold_doc": null, "gold": [], "split": "test"}
+{"id": "u08", "question": "How many users does AgriLens have in production?", "answerable": false, "gold_doc": null, "gold": [], "split": "dev"}
+{"id": "u09", "question": "What is the exchange rate used by the stock dashboard for yen?", "answerable": false, "gold_doc": null, "gold": [], "split": "test"}
+{"id": "u10", "question": "Which projects use Terraform for infrastructure?", "answerable": false, "gold_doc": null, "gold": [], "split": "dev"}
+{"id": "u11", "question": "What is the uptime SLA of the supply chain demo?", "answerable": false, "gold_doc": null, "gold": [], "split": "test"}
+{"id": "u12", "question": "Which university did the author graduate from?", "answerable": false, "gold_doc": null, "gold": [], "split": "dev"}
+{"id": "u13", "question": "What is the latency of the GraphQL endpoint in VayuCast?", "answerable": false, "gold_doc": null, "gold": [], "split": "test"}
+{"id": "u14", "question": "Which project uses Redis as a message broker?", "answerable": false, "gold_doc": null, "gold": [], "split": "dev"}
+{"id": "u15", "question": "How much did the Databricks workspace cost per month?", "answerable": false, "gold_doc": null, "gold": [], "split": "test"}
+{"id": "u16", "question": "What is the cat breed classification accuracy?", "answerable": false, "gold_doc": null, "gold": [], "split": "dev"}
+{"id": "u17", "question": "Which projects are written in Go?", "answerable": false, "gold_doc": null, "gold": [], "split": "test"}
+{"id": "u18", "question": "What is the CEO of Coal India's name?", "answerable": false, "gold_doc": null, "gold": [], "split": "dev"}
+{"id": "u19", "question": "What is the battery life of the drowsiness detection camera?", "answerable": false, "gold_doc": null, "gold": [], "split": "test"}
