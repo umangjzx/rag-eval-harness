@@ -40,6 +40,59 @@ Read this plainly:
 - The extractive answerer is weak: even with the right chunk in the top 5 (82%), choosing the right sentence gets 44% (and only 32% once refusals are counted). That gap is what an LLM reader would be for, and I did not measure that.
 - Citation validity is 100% because the extractive quote is sliced straight from the chunk. The check matters for the LLM path, where it is tested with stubs (fabricated quote, unknown chunk id, malformed JSON, network failure, injected refusal) and always ends in a refusal.
 
+## Architecture
+
+```mermaid
+flowchart LR
+    corpus[("corpus/*.md<br/>project READMEs")]
+    chunker["chunker.py<br/>load_corpus, chunk_markdown"]
+    index["retrieval.py Index<br/>tokens, TF, IDF"]
+    subgraph retr["retrievers built by build()"]
+        bm25["BM25"]
+        tfidf["TfIdf"]
+        hybrid["Hybrid (rank fusion)"]
+        docaware["DocAware variants<br/>bm25+doc, tfidf+doc, hybrid+doc"]
+    end
+    cov["coverage()<br/>refusal threshold check"]
+    ext["ExtractiveAnswerer<br/>best sentence, verbatim quote"]
+    llm["LLMAnswerer<br/>optional, LLM_BASE_URL set"]
+    endpoint["OpenAI-compatible endpoint"]
+    verify["verify_citations()<br/>quote must be verbatim in chunk"]
+    result["Answer with citation<br/>or refusal"]
+    api["serve.py<br/>FastAPI: POST /ask, GET /health"]
+    questions[("eval/questions.jsonl<br/>dev and test split")]
+    evalpy["evaluate.py<br/>retrieval metrics, tune threshold on dev,<br/>grade on test"]
+    results[("results/eval.json")]
+    corpus --> chunker
+    chunker --> index
+    index --> bm25
+    index --> tfidf
+    index --> hybrid
+    bm25 --> docaware
+    tfidf --> docaware
+    hybrid --> docaware
+    retr --> cov
+    cov -->|"below threshold"| result
+    cov -->|"covered"| ext
+    cov -->|"covered"| llm
+    llm -->|"chat completion"| endpoint
+    llm --> verify
+    ext --> result
+    verify --> result
+    api --> ext
+    api -.-> llm
+    questions --> evalpy
+    evalpy --> retr
+    evalpy --> ext
+    evalpy --> results
+    results -.->|"selected retriever and threshold"| api
+```
+
+- **Chunking and index:** `src/ragharness/chunker.py` (`load_corpus`) and `src/ragharness/retrieval.py` (`Index`, `BM25`, `TfIdf`, `Hybrid`, `DocAware`, `build`).
+- **Answering, refusal and citation check:** `src/ragharness/answer.py` (`ExtractiveAnswerer`, `LLMAnswerer`, `verify_citations`); `coverage()` in `retrieval.py` drives the refusal threshold.
+- **API:** `src/ragharness/serve.py` (`create_app`), which reads the selected retriever and tuned threshold from `results/eval.json`.
+- **Evaluation:** `src/ragharness/evaluate.py` with `eval/questions.jsonl` (built by `tools/build_questions.py`), writing `results/eval.json`, which CI recomputes and compares.
+
 ## What I did, in order (so you can judge the numbers)
 
 1. Built the question set; every gold string is checked to literally occur in its document, and every unanswerable question is checked to have no matching term anywhere in the corpus (`tools/build_questions.py`).
