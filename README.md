@@ -8,7 +8,7 @@ Three ideas:
 2. **Refusing is a feature.** If the question's terms are not covered by what was retrieved, the system says so instead of guessing.
 3. **Measure it.** 70 hand-written questions (50 answerable, 20 deliberately unanswerable), split into dev and test. The refusal threshold is tuned on dev; headline numbers are test, with 95% confidence intervals.
 
-No model download and no API key is needed to run or evaluate it. The retrievers are BM25, TF-IDF and their fusion, written from scratch. An optional LLM path (any OpenAI-compatible endpoint: Groq, Gemini, OpenRouter, Ollama) uses the same verification, **but I have only tested it against a stub, never a live model**.
+No model download and no API key is needed to run or evaluate it. The retrievers are BM25, TF-IDF and their fusion, written from scratch. `build()` also wraps each of the three in a `DocAware` variant (`bm25+doc`, `tfidf+doc`, `hybrid+doc`) that ranks a document's chunks first when the question names that document, so six retrievers are built in total. An optional LLM path (any OpenAI-compatible endpoint: Groq, Gemini, OpenRouter, Ollama) uses the same verification, **but I have only tested it against a stub, never a live model**.
 
 ## Results (`python -m ragharness.evaluate`, saved in `results/eval.json`)
 
